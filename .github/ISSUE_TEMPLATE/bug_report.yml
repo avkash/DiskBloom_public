@@ -1,0 +1,38 @@
+name: Bug report
+description: Something in DiskBloom doesn't work as expected
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve DiskBloom! Please check [existing issues](https://github.com/avkash/DiskBloom_public/issues) first.
+        Don't include personal information (emails, private file paths) since issues are public.
+  - type: input
+    id: version
+    attributes:
+      label: DiskBloom version
+      description: In DiskBloom, open About and press **Copy Version Info**, then paste it here.
+      placeholder: "DiskBloom 1.0.2 (build 001001) · …"
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you see, and what did you expect to see?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Scan Macintosh HD
+        2. Open Largest Files
+        3. ...
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Drag images here if they help. Blur anything private first.

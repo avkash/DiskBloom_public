@@ -1,0 +1,25 @@
+name: Feature request
+description: Suggest an idea or improvement for DiskBloom
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Got an idea? Please search [existing requests](https://github.com/avkash/DiskBloom_public/issues?q=label%3Aenhancement) first and 👍 the ones you'd like.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like DiskBloom to do?
+      description: Describe the problem you're trying to solve or the idea.
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: How would it work?
+      description: Optional. How you imagine it working in the app.
+  - type: input
+    id: version
+    attributes:
+      label: DiskBloom version (optional)
